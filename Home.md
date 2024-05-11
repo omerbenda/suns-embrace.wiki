@@ -1,3 +1,3 @@
 Welcome to the Sun's Embrace mod wiki!
 ---
-Choose your minecraft version in the sidebar to see info
+Choose your Minecraft version in the sidebar to see info
